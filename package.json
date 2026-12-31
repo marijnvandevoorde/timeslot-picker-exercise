@@ -10,7 +10,7 @@
     "preview": "vite preview"
   },
   "dependencies": {
-    "@atlaskit/button": "^25.8.6",
+    "@atlaskit/button": "^25.8.7",
     "@atlaskit/css-reset": "^8.4.11",
     "@atlaskit/datetime-picker": "^19.5.9",
     "@atlaskit/form": "^18.3.9",
@@ -23,6 +23,6 @@
     "@types/react-dom": "^19.3.0",
     "@vitejs/plugin-react": "^6.4.0",
     "typescript": "^7.1.2",
-    "vite": "^8.4.5"
+    "vite": "^8.4.6"
   }
 }
